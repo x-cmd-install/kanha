@@ -48,12 +48,12 @@ Total: **1,051** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 0 | 0 | 3 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -82,6 +82,14 @@ Total: **1,051** lines of code across **23** files in the top 5 languages.
 | [kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz) | 2.8 MiB | `native/linux/x64/musl` |
 | [kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz.sha512) | 177 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/kanha). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.1.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kanha lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kanha` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +99,4 @@ Install metadata for kanha lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:27:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:23:33Z._
