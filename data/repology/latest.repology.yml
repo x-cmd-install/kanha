@@ -66,6 +66,17 @@
     - hi@pwnwriter.me
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: kanha
+  visiblename: kanha
+  version: 0.1.2
+  origversion: null
+  status: newest
+  summary: Web-app pentesting suite written in rust
+  maintainers:
+    - hi@pwnwriter.me
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: kanha
   visiblename: kanha
