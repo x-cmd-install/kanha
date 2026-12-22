@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2085338,
       "digest": null,
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2023-10-17T16:45:09Z",
       "updated_at": "2023-10-17T16:45:09Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 172,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2023-10-17T16:45:08Z",
       "updated_at": "2023-10-17T16:45:08Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-aarch64-apple-darwin.tar.gz.sha512"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2808778,
       "digest": null,
-      "download_count": 90,
+      "download_count": 91,
       "created_at": "2023-10-17T16:44:07Z",
       "updated_at": "2023-10-17T16:44:08Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-aarch64-unknown-linux-musl.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2670411,
       "digest": null,
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2023-10-17T16:42:55Z",
       "updated_at": "2023-10-17T16:42:55Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-armv5te-unknown-linux-gnueabi.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2650164,
       "digest": null,
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2023-10-17T16:43:10Z",
       "updated_at": "2023-10-17T16:43:10Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1746477,
       "digest": null,
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2023-10-17T16:46:10Z",
       "updated_at": "2023-10-17T16:46:10Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-i686-pc-windows-msvc.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 2781835,
       "digest": null,
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2023-10-17T16:43:35Z",
       "updated_at": "2023-10-17T16:43:35Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-i686-unknown-linux-gnu.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 174,
       "digest": null,
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2023-10-17T16:43:34Z",
       "updated_at": "2023-10-17T16:43:34Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-i686-unknown-linux-gnu.tar.gz.sha512"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3079507,
       "digest": null,
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2023-10-17T16:43:07Z",
       "updated_at": "2023-10-17T16:43:08Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-i686-unknown-linux-musl.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 175,
       "digest": null,
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2023-10-17T16:43:07Z",
       "updated_at": "2023-10-17T16:43:07Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-i686-unknown-linux-musl.tar.gz.sha512"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2170765,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2023-10-17T16:44:55Z",
       "updated_at": "2023-10-17T16:44:55Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-apple-darwin.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1897900,
       "digest": null,
-      "download_count": 75,
+      "download_count": 77,
       "created_at": "2023-10-17T16:45:54Z",
       "updated_at": "2023-10-17T16:45:55Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-pc-windows-msvc.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2966868,
       "digest": null,
-      "download_count": 526,
+      "download_count": 527,
       "created_at": "2023-10-17T16:43:11Z",
       "updated_at": "2023-10-17T16:43:12Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 177,
       "digest": null,
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2023-10-17T16:43:11Z",
       "updated_at": "2023-10-17T16:43:11Z",
       "browser_download_url": "https://github.com/pwnwriter/kanha/releases/download/v-v0.1.2/kanha--v0.1.2-x86_64-unknown-linux-musl.tar.gz.sha512"
